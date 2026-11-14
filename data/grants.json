@@ -1,5 +1,30 @@
 [
   {
+    "title": "Catalyst Award",
+    "funderType": "JHU internal",
+    "eligibility": "Prime",
+    "expectedAwards": "20",
+    "amount": 100000,
+    "amountDetail": "over total award period",
+    "amountIdc": "No IDC Allowed",
+    "duration": "2 years",
+    "addedDate": "2026-11-14",
+    "piRestriction": "Early Stage Investigator",
+    "link": "https://research.jhu.edu/catalyst-awards/application/",
+    "description": "The Johns Hopkins Catalyst Awards provide up to $100,000 to support the promising research and creative endeavors of our early career faculty with the goal of launching them on a path to a sustainable and rewarding academic career. We encourage applicants to propose a project that will help solidify their rising position within their field. The term “early-career” is defined as any full-time tenure-track faculty member who was first appointed to a full-time, tenure track faculty position at any institution within no less than three (3) years and no more than ten (10) years as of July 1 of the deadline year. Eligible 2027 applicants were appointed to their first full-time, tenure track faculty position between July 1, 2017 and June 30, 2024.",
+    "keywords": [
+      "General Research"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1794683492293_181_p2ifyoija",
+    "deadlines": [
+      "2027-02-15"
+    ]
+  },
+  {
     "title": "Tribal Community Grant",
     "funderType": "Foundation",
     "agencyName": "American Academy of Pediatrics",
