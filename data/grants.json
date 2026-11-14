@@ -1,5 +1,28 @@
 [
   {
+    "title": "Discovery Award",
+    "funderType": "JHU internal",
+    "eligibility": "Prime",
+    "amount": 150000,
+    "amountDetail": "over total award period",
+    "amountIdc": "No IDC Allowed",
+    "duration": "2 years",
+    "addedDate": "2026-11-14",
+    "link": "https://research.jhu.edu/discovery-awards/application/",
+    "description": "The Johns Hopkins Discovery Awards provide up to $150,000 provide support to cross divisional teams, comprised of faculty and/or non-faculty members from at least two schools or affiliates of the university, who are poised to arrive at important discoveries or creative works. This award is meant to spark collaboration between faculty/staff. Applications are open to tenured, tenure-track, and non-tenure JHU faculty, including clinical, research, practice, and teaching faculty.",
+    "keywords": [
+      "General Research"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1794683697956_182_19l3qlohi",
+    "deadlines": [
+      "2027-02-04"
+    ]
+  },
+  {
     "title": "Catalyst Award",
     "funderType": "JHU internal",
     "eligibility": "Prime",
