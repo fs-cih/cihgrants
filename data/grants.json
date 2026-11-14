@@ -1,5 +1,30 @@
 [
   {
+    "title": "Tribal Community Grant",
+    "funderType": "Foundation",
+    "agencyName": "American Academy of Pediatrics",
+    "eligibility": "Secondary",
+    "expectedAwards": "4",
+    "amount": 50000,
+    "amountDetail": "over total award period",
+    "amountIdc": "No IDC Allowed",
+    "duration": "7 months",
+    "addedDate": "2026-11-14",
+    "link": "https://livejohnshopkins-my.sharepoint.com/:b:/g/personal/amackey4_jh_edu/IQBCoFvIrUUnQ4mLBE4PxAYeAeiAHnceHeXyKrKlgHQYpK4?e=UGgPv2",
+    "description": "The Healthy Native Babies Project (HNBP) is a culturally tailored adaptation of the national Safe to Sleep campaign to reduce sleep related infant deaths, including sudden infant death syndrome (SIDS), among American Indian and Alaska Native (AI/AN) infants. The grants will support planning and implementation of new projects and/or expansion of existing projects to increase Native families’ access to safe infant sleep resources and education through distribution and implementation of HNBP resources.",
+    "keywords": [
+      "Early Childhood"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1794683189381_180_ryr1h59yq",
+    "deadlines": [
+      "2026-12-20"
+    ]
+  },
+  {
     "title": "Systems Biology of Infection and Inflammation in Chronic Diseases (U19 Clinical Trial Not Allowed)",
     "funderType": "Federal",
     "agencyName": "NIH, NIAID, NEI, NHLBI, NHGRI, NIA, NIAMS, NIDCR, ORWH, ODSS",
