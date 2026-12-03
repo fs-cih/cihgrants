@@ -1,5 +1,38 @@
 [
   {
+    "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
+    "funderType": "Federal",
+    "agencyName": "NIH, NCCIH, OAR, NEI, NHLBI, NHGRI, NIA, NIAAA, NIBIB, NIDDK, NIDA, NIEHS, NIGMS, NIMH, NINR, NIMHD, THRO, ORWH",
+    "eligibility": "Prime",
+    "amount": 350000,
+    "amountDetail": "per year",
+    "amountIdc": "Excluding IDC",
+    "duration": "3 years",
+    "addedDate": "2026-12-03",
+    "link": "https://files.simpler.grants.gov/opportunities/b08f815b-a840-48cb-bd2e-62caa8fd5482/attachments/22866573-6c54-4ad3-88d0-1c5b0d82fb2a/PAR-28-011-Full-Announcement.html",
+    "description": "This Notice of Funding Opportunity (NOFO) invites applications for feasibility studies that will help researchers design and conduct future definitive clinical trials, such as efficacy, effectiveness, pragmatic, dissemination and implementation, or phase II and later trials. Feasibility trials are often necessary to design or plan the subsequent definitive clinical trial. Feasibility studies include mixed methods and feasibility clinical trials to assess the feasibility of recruitment, randomization, retention, intervention delivery, data collection, adherence, acceptability, and/or to develop or adapt intervention components or protocols. The proposed feasibility research is expected to enhance the rigor and reproducibility of the future trial methods. The subsequent definitive clinical trial is expected to have the potential to make a significant impact on public health.",
+    "keywords": [
+      "General Research"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1796310288555_183_odtoly8rz",
+    "deadlines": [
+      "2027-02-16",
+      "2027-06-16",
+      "2027-10-16",
+      "2028-02-16",
+      "2028-06-16",
+      "2028-10-16",
+      "2029-02-16",
+      "2029-06-16",
+      "2029-10-16",
+      "2030-02-16"
+    ]
+  },
+  {
     "title": "Discovery Award",
     "funderType": "JHU internal",
     "eligibility": "Prime",
