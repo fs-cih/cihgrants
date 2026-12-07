@@ -1,5 +1,39 @@
 [
   {
+    "title": "Early-Stage Investigator Visionary Award (DP2 Clinical Trial Not Allowed)",
+    "funderType": "Federal",
+    "agencyName": "NIH, NEI, NIA, NIAID, NIMHD, FIC",
+    "eligibility": "Prime",
+    "amount": 300000,
+    "amountDetail": "per year",
+    "amountIdc": "Excluding IDC",
+    "duration": "5 years",
+    "addedDate": "2026-12-07",
+    "piRestriction": "Early Stage Investigator",
+    "link": "https://files.simpler.grants.gov/opportunities/6e628d8f-c560-4587-a47e-db62d12bf210/attachments/a541dbf7-aa1e-4a4d-9142-6ef42d8dc023/PAR-28-066-Full-Announcement.html",
+    "description": "The Early-Stage Investigator Visionary Award supports postdoctoral and other candidates in non-independent equivalent positions with early-stage investigator status or newly independent Early Stage Investigators of exceptional creativity who propose novel, original and insightful research studies within the mission of the corresponding participating funding institute or center. Applications responding to this NOFO should be mission-driven and result in significant public health impact. Applications should rigorously test scientific paradigms, advance understanding of key concepts or challenges in biomedical research, and propose highly impactful research. Applications proposing unexpected convergence of disciplines, new scientific directions, or the use of novel methodologies are encouraged.",
+    "keywords": [
+      "General Research"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1796650484021_184_h4niri2hd",
+    "deadlines": [
+      "2027-01-25",
+      "2027-05-25",
+      "2027-09-25",
+      "2028-01-25",
+      "2028-05-25",
+      "2028-09-25",
+      "2029-01-25",
+      "2029-05-25",
+      "2029-09-25",
+      "2030-01-25"
+    ]
+  },
+  {
     "title": "Feasibility Studies to Inform the Design of Future Clinical Trials (R34 Clinical Trial Required)",
     "funderType": "Federal",
     "agencyName": "NIH, NCCIH, OAR, NEI, NHLBI, NHGRI, NIA, NIAAA, NIBIB, NIDDK, NIDA, NIEHS, NIGMS, NIMH, NINR, NIMHD, THRO, ORWH",
