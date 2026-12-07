@@ -1,5 +1,38 @@
 [
   {
+    "title": "Pragmatic Trials Conducted in Health Care and Public Health Settings (UG3/UH3 Clinical Trial Required)",
+    "funderType": "Federal",
+    "agencyName": "NIH, NCCIH, OAR, NEI, NHLBI, NHGRI, NIA, NIAAA, NIAID, NICHD, NIDCD, NIDDK, NIDA, NIEHS, NINDS, NINR, NIMHD, NCI, ORWH",
+    "eligibility": "Prime",
+    "amount": 0,
+    "amountDetail": "",
+    "amountIdc": "Excluding IDC",
+    "duration": "7 years",
+    "addedDate": "2026-12-07",
+    "link": "https://files.simpler.grants.gov/opportunities/106cd2d3-4fa8-4b20-a519-4eed2b256b3c/attachments/f3700aa2-f18a-4744-9e9d-98c192056793/PAR-28-010-Full-Announcement.html",
+    "description": "The purpose of this Notice of Funding Opportunity (NOFO) is to generate empirical evidence from a clinical trial to inform the use of evidence-based interventions and/or implementation strategies across different populations, settings, and health outcomes. This NOFO supports large, well-designed pragmatic trials that test how effective interventions and implementation strategies are in real-world health care or public health settings. Pragmatic trials are often conducted in different types of health systems and organizations to examine how interventions can be adapted across systems and regions. Results are intended to help decision makers – such as patients, communities, clinicians, administrators, health care systems, and payers – make informed choices to improve individual and population health.",
+    "keywords": [
+      "General Research"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "unusualFundingCircumstances": "NIH unlimited funding",
+    "nihUnlimitedFunds": true,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1796650880119_186_k7fao76vr",
+    "deadlines": [
+      "2027-02-09",
+      "2027-06-09",
+      "2027-10-08",
+      "2028-02-09",
+      "2028-06-09",
+      "2028-10-10",
+      "2029-02-09",
+      "2029-06-11",
+      "2029-10-09"
+    ]
+  },
+  {
     "title": "Tribal Maternal, Infant, and Early Childhood Home Visiting Program: Development and Implementation Grants",
     "funderType": "Federal",
     "agencyName": "HHS, ACF",
