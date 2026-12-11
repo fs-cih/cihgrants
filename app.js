@@ -1160,7 +1160,7 @@ function buildShareMailto(g) {
   const plainText = (s) => (s || "").replace(/[\r\n]/g, " ");
 
   const bodyLines = [
-    `Hi! The following grant opportunity is currently open and may align with your work. To explore additional grant opportunities, you can check out the CIH Grant & Prospect Opportunities Database: ${cihDatabaseUrl}`,
+    `Hi! The following grant opportunity was recently published, is currently open, and may align with your work. To explore additional grant opportunities, you can check out the CIH Grant & Prospect Opportunities Database: ${cihDatabaseUrl}`,
     "",
     `Title: ${plainText(title)}`,
     `Link: ${grantUrl}`,
@@ -1220,7 +1220,7 @@ function buildShareMailtoMultiple(grantList) {
   const subject = encodeURIComponent(`Potential Grants: ${count} ${pluralize(count, 'opportunity', 'opportunities')}`);
 
   const bodyLines = [
-    `Hi! The following ${count} grant ${pluralize(count, 'opportunity', 'opportunities')} ${count === 1 ? 'is' : 'are'} currently open and may align with your work. To explore additional grant opportunities, you can check out the CIH Grant & Prospect Opportunities Database: ${cihDatabaseUrl}`,
+    `Hi! The following ${count} grant ${pluralize(count, 'opportunity', 'opportunities')} ${count === 1 ? 'is' : 'are'} were recently published, are currently open, and may align with your work. To explore additional grant opportunities, you can check out the CIH Grant & Prospect Opportunities Database: ${cihDatabaseUrl}`,
   ];
 
   sorted.forEach(g => {
