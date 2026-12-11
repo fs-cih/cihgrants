@@ -1,5 +1,31 @@
 [
   {
+    "title": "High-Priority Research in Tobacco Regulatory Science (R01 Clinical Trial Optional)",
+    "funderType": "Federal",
+    "agencyName": "NIH, NHLBI, NIDA, NCI",
+    "eligibility": "Prime",
+    "amount": 500000,
+    "amountDetail": "per year",
+    "amountIdc": "Excluding IDC",
+    "duration": "5 years",
+    "addedDate": "2026-12-11",
+    "link": "https://files.simpler.grants.gov/opportunities/84650d31-209c-4f65-9264-c872352a7eee/attachments/57637208-a441-4bfe-a7ce-5278ae6de0cb/RFA-OD-27-007-Full-Announcement.html",
+    "description": "The Tobacco Regulatory Science Program, participating NIH Institutes and Centers (ICs), and the United States Food and Drug Administration (FDA) Center for Tobacco Products (CTP) are issuing a Notice of Funding Opportunity (NOFO) soliciting R01 applications for High-Priority Research Projects in Tobacco Regulatory Science (Clinical Trial Optional). The FDA and NIH share an interest in supporting research that could inform FDA tobacco regulatory authorities. High-priority research encouraged by this NOFO is expected to provide additional scientific data to the research base to inform the regulation of tobacco products to protect public health. Although a vast and sound science base exists related to the Family Smoking Prevention and Tobacco Control Act (FSPTCA), Public Law 111-31, the NOFO will seek high-priority research that will provide additional science for the FDA to consider as it implements the FSPTCA.",
+    "keywords": [
+      "Tobacco Control"
+    ],
+    "pin": false,
+    "letterOfInterest": false,
+    "nihUnlimitedFunds": false,
+    "nihUnlimitedFundingAuthorizationRequired": false,
+    "id": "grant_1797005643177_188_exweifrzk",
+    "deadlines": [
+      "2027-02-01",
+      "2027-06-11",
+      "2028-02-11"
+    ]
+  },
+  {
     "title": "NIDDK Disease Research and Translational Core Centers (P30 Clinical Trial Optional)",
     "funderType": "Federal",
     "agencyName": "NIH, NIDDK",
